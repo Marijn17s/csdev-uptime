@@ -4,22 +4,22 @@
     "url": "https://csdev.me",
     "icon": "https://icons.duckduckgo.com/ip3/csdev.me.ico",
     "slug": "csdev",
-    "status": "down",
-    "uptime": "99.62%",
-    "uptimeDay": "94.68%",
-    "uptimeWeek": "99.24%",
-    "uptimeMonth": "99.83%",
-    "uptimeYear": "99.62%",
+    "status": "up",
+    "uptime": "99.55%",
+    "uptimeDay": "78.63%",
+    "uptimeWeek": "96.95%",
+    "uptimeMonth": "99.30%",
+    "uptimeYear": "99.55%",
     "time": 631,
-    "timeDay": 0,
-    "timeWeek": 531,
-    "timeMonth": 557,
+    "timeDay": 617,
+    "timeWeek": 542,
+    "timeMonth": 563,
     "timeYear": 631,
     "dailyMinutesDown": {
       "2026-08-08": 576,
       "2026-09-26": 274,
       "2026-10-21": 305,
-      "2026-12-18": 77
+      "2026-12-18": 308
     }
   }
 ]
